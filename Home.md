@@ -1,1 +1,1 @@
-Welcome to the abacus wiki!
+Welcome to the abacus wiki! Please check out the [[Project Sepcifications|Project Specifications]] or the [[Description of the Internals|Internals]].
